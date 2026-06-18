@@ -19,3 +19,9 @@ enable = [
 disable = [
   "org.fedoraproject.Anaconda.Modules.Subscription",
 ]
+
+[[customizations.repository]]
+id = "terra-mesa"
+name = "Terra Mesa"
+baseurl = "https://repo.terra-mesa.org/fedora/$releasever/$basearch/" # Or whatever URL Bazzite uses natively
+gpgcheck = false
